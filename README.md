@@ -74,4 +74,3 @@ Developed by: [Your Name] & [Partner's Name] Course: Artificial Intelligence - T
 1. **Update the Names**: Replace `[Your Name]` and `[Partner's Name]` at the bottom.
 2. **Check the logic**: Since you have both `app.py` and `fraud_detection.py`, I have included both in the "How to Run" section so your sir can choose whichever he prefers to see.
 
-**Would you like me to help you draft the "Project Proposal" (Phase 1) document based on this code?**
