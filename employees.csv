@@ -1,0 +1,51 @@
+employee_id,department,designation,avg_monthly_expense
+101,IT,Software Engineer,42000
+102,IT,System Analyst,45000
+103,HR,HR Officer,26000
+104,HR,Recruiter,28000
+105,Finance,Accountant,35000
+106,Finance,Auditor,38000
+107,Admin,Office Manager,32000
+108,Admin,Clerk,22000
+109,IT,DevOps Engineer,50000
+110,IT,QA Engineer,37000
+111,Marketing,Executive,30000
+112,Marketing,Manager,45000
+113,Sales,Sales Officer,34000
+114,Sales,Sales Manager,52000
+115,Procurement,Officer,29000
+116,Procurement,Manager,43000
+117,Logistics,Coordinator,31000
+118,Logistics,Supervisor,39000
+119,Support,Helpdesk Officer,25000
+120,Support,Team Lead,41000
+121,IT,Backend Developer,48000
+122,IT,Frontend Developer,46000
+123,Finance,Junior Accountant,27000
+124,Finance,Senior Accountant,42000
+125,Admin,Receptionist,20000
+126,HR,HR Manager,47000
+127,Marketing,SEO Specialist,33000
+128,Marketing,Content Writer,28000
+129,Sales,Regional Officer,44000
+130,Sales,Territory Manager,51000
+131,IT,Network Engineer,47000
+132,IT,System Admin,49000
+133,Support,Customer Support,24000
+134,Support,Support Supervisor,36000
+135,Logistics,Warehouse Officer,30000
+136,Logistics,Operations Manager,48000
+137,Procurement,Assistant,26000
+138,Procurement,Senior Manager,52000
+139,Finance,Budget Analyst,40000
+140,Finance,Cost Controller,45000
+141,HR,Training Officer,31000
+142,HR,Compliance Officer,34000
+143,Marketing,Brand Manager,50000
+144,Sales,Key Account Manager,55000
+145,IT,Security Analyst,53000
+146,IT,AI Engineer,60000
+147,Admin,Facilities Manager,38000
+148,Support,Technical Support,35000
+149,Logistics,Fleet Manager,47000
+150,Procurement,Contract Manager,49000
